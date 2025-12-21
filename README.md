@@ -1,22 +1,52 @@
-# ¡Hola! Soy Erika 👋
+# ¡Hola! Soy Erika Díaz Granados 👋
+### 🏭 Ingeniera Industrial | Data Analyst & Operations Specialist
 
-Analista de Datos en formación, con un enfoque en traducir datos en soluciones de negocio que impulsan el crecimiento. Aplico mis conocimientos en Tableau y limpieza de datos para ayudar a las empresas a tomar decisiones informadas y estratégicas.
+Soy una **Ingeniera Industrial** apasionada por la intersección entre la **Optimización de Procesos** y el **Business Intelligence**. Mi enfoque profesional se centra en traducir datos complejos en estrategias operativas claras que mejoren la eficiencia y la rentabilidad.
 
-Mi portafolio de proyectos demuestra mi capacidad para abordar problemas desde la comprensión del problema del cliente hasta la entrega de un dashboard final con recomendaciones accionables.
+Actualmente basada en **Madrid**, combino mi experiencia en gestión de operaciones (Real-Time Management) y cumplimiento normativo con un stack tecnológico moderno para impulsar la **Industria 4.0** y la **Sostenibilidad (Agenda 2030)**.
 
-### 🛠️ Habilidades Técnicas
+---
 
-* **Herramientas de Visualización:** Tableau
-* **Limpieza y Transformación de Datos:** Google Sheets, Limpieza de Datos (Nulos, Atípicos, Duplicados)
-* **Lenguajes de Programación (En Aprendizaje):** SQL, R
+### 🛠️ Habilidades Tecnológico (Tech Stack)
 
-### 📈 Proyectos Destacados
+Me especializo en el ciclo completo del dato: desde la extracción y limpieza hasta la visualización estratégica para la toma de decisiones.
 
-* **Análisis de Operaciones y Ventas en Hostelería:**
-    * **Resumen:** Proyecto de consultoría para una cafetería, con el objetivo de optimizar la gestión de inventario y la planificación de personal a través del análisis de datos de ventas.
-    * **Mi rol:** Actué como analista, limpiando y enriqueciendo los datos para identificar patrones clave, y construí un dashboard interactivo para visualizar los hallazgos.
-    * **Ver el proyecto:** [https://public.tableau.com/app/profile/erika.diaz.granados/vizzes]
+* **Business Intelligence & Visualización:**
+    * 📊 **Tableau:** Creación de dashboards interactivos, Storytelling de datos, KPIs operativos.
+    * 📈 **Excel Avanzado:** Macros, Tablas Dinámicas, Modelado de datos.
+* **Análisis & Bases de Datos:**
+    * 🗄️ **SQL (BigQuery):** Consultas para extracción, filtrado y agregación de datos.
+    * 🐍 **Python:** Análisis exploratorio de datos (Pandas) y automatización básica.
+* **Ingeniería & Investigación:**
+    * 🏗️ **Gestión de Operaciones:** Control de KPIs (AHT, SLAs), Capacity Planning.
+    * 🌍 **Sostenibilidad:** Análisis bibliométrico (VOSviewer), Scopus, ODS 2030.
 
-### 🎯 Enfoque Profesional
+---
 
-Estoy listo para colaborar en proyectos que requieran un análisis de datos profundo para resolver desafíos de negocio. Mi objetivo es proporcionar insights de alto impacto que ayuden a las empresas a crecer.
+### 🚀 Proyecto Destacado
+
+#### 🌍 Analisis de macroeconomia en Colombia
+**Herramientas:** Tableau | SQL | Limpieza de Datos
+
+* **Contexto:** Análisis estratégico de grandes volúmenes de datos económicos para identificar patrones de crecimiento, inflación y tendencias de desarrollo en diversas regiones.
+* **Mi Rol (Ingeniería de Datos):** * Extracción y normalización de datasets provenientes de fuentes públicas.
+    * Diseño de un **Dashboard** para visualizar la correlación entre variables económicas críticas.
+    * Generación de insights para la comprensión de mercados globales.
+* **🔗 [VER PROYECTO AQUÍ](https://github.com/erika-97/analisis_macroeconomia_colombia)**
+
+---
+
+### 💼 Experiencia Relevante
+
+* **Control Operativo (RTM):** Optimización de flujos de trabajo y monitoreo de eficiencia en tiempo real (Foundever).
+* **Ingeniería de Procesos:** Digitalización de matrices de capacitación y cumplimiento normativo en sector salud (Clínica Auna).
+* **Investigación ODS:** Análisis de la cadena de valor agroalimentaria y su impacto en el ODS 2 (Hambre Cero).
+
+---
+
+### 📫 Conectemos
+
+Estoy lista para aportar valor inmediato en roles de **Analista de Operaciones, Supply Chain o Datos** en Madrid.
+
+* 💼 **LinkedIn:** [www.linkedin.com/in/erika-diaz-granados](https://www.linkedin.com/in/erika-diaz-granados)
+* 📧 **Email:** epaola.p23@gmail.com
